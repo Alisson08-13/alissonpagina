@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ejemplo Completo sobre HTML</title>
+    <style>
+
+        body {
+            background-color: #f0f8ff;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png');
+            background-repeat: no-repeat;
+            background-position: right bottom;
+            background-size: 150px;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+     
+        h1 {
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+            text-decoration: underline;
+            color: #e44d26;
+        }
+
+       
+        .centrado {
+            text-align: center;
+        }
+        .izquierda {
+            text-align: left;
+        }
+        .derecha {
+            text-align: right;
+        }
+        .justificado {
+            text-align: justify;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        table, th, td {
+            border: 2px solid #e44d26;
+        }
+        th {
+            background-color: #f16529;
+            color: white;
+            padding: 10px;
+        }
+        td {
+            background-color: #ffeddc;
+            padding: 8px;
+        }
+
+       
+        .tabla-decorada {
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/100px-HTML5_logo_and_wordmark.svg.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 80px;
+            color: #333;
+        }
+
+      
+        .img-container {
+            text-align: center;
+            margin: 40px 0;
+            position: relative;
+            width: 320px;
+            height: 320px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .img-movible {
+            width: 200px;
+            height: auto;
+            position: relative;
+            animation: mover 4s infinite alternate ease-in-out;
+            border: 3px solid #e44d26;
+            border-radius: 15px;
+        }
+
+        @keyframes mover {
+            0% { left: 0; top: 0; }
+            50% { left: 30px; top: 20px; }
+            100% { left: 0; top: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <h1>Lenguaje HTML</h1>
+
+  
+    <h2>Características principales</h2>
+    <ol>
+        <li>Lenguaje de marcado para la web</li>
+        <li>Estructura los contenidos</li>
+        <li>Usa etiquetas para definir elementos</li>
+        <li>Compatible con CSS y JavaScript</li>
+    </ol>
+
+    <h2>Usos comunes</h2>
+    <ul>
+        <li>Creación de páginas web</li>
+        <li>Definición de formularios</li>
+        <li>Integración multimedia</li>
+        <li>Optimización SEO</li>
+    </ul>
+
+    <h2>Terminología HTML</h2>
+    <dl>
+        <dt><strong>Etiqueta</strong></dt>
+        <dd>Elemento que define la estructura y contenido en HTML.</dd>
+
+        <dt><strong>Elemento</strong></dt>
+        <dd>La combinación de una etiqueta de apertura, contenido y etiqueta de cierre.</dd>
+
+        <dt><strong>Atributo</strong></dt>
+        <dd>Información adicional dentro de una etiqueta para modificar su comportamiento.</dd>
+    </dl>
+
+  
+    <p class="centrado">Este párrafo está centrado para llamar la atención.</p>
+    <p class="izquierda">Este párrafo está alineado a la izquierda, que es el alineado estándar.</p>
+    <p class="derecha">Este párrafo está alineado a la derecha, útil para notas o citas.</p>
+    <p class="justificado">
+        Este párrafo está justificado, lo que hace que el texto quede alineado en ambos lados, ofreciendo un aspecto más formal y equilibrado en bloques de texto largos.
+    </p>
+
+    
+    <h2>Elementos básicos de HTML</h2>
+    <table>
+        <tr>
+            <th>Elemento</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td>&lt;html&gt;</td>
+            <td>Raíz del documento HTML</td>
+        </tr>
+        <tr>
+            <td>&lt;head&gt;</td>
+            <td>Metadatos y enlaces</td>
+        </tr>
+        <tr>
+            <td>&lt;body&gt;</td>
+            <td>Contenido visible de la página</td>
+        </tr>
+    </table>
+
+ 
+    <h2>Etiquetas especiales</h2>
+    <table class="tabla-decorada" style="width: 60%; margin: auto;">
+        <tr>
+            <th>Etiqueta</th>
+            <th>Uso</th>
+        </tr>
+        <tr>
+            <td>&lt;a&gt;</td>
+            <td>Crear enlaces</td>
+        </tr>
+        <tr>
+            <td>&lt;img&gt;</td>
+            <td>Insertar imágenes</td>
+        </tr>
+        <tr>
+            <td>&lt;form&gt;</td>
+            <td>Crear formularios</td>
+        </tr>
+    </table>
+
+   
+    <h2 class="centrado">Logo HTML en movimiento</h2>
+    <div class="img-container">
+        <img class="img-movible" src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="Logo" />
+    </div>
+</html>

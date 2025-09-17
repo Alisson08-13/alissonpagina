@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transformando Nuestro Entorno</title>
+  <link rel="stylesheet" href="act 5.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Transformando Nuestro Entorno</h1>
+      <p>Educación para el reciclaje y cuidado comunitario</p>
+      <a href="#info" class="btn">Conoce más</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Informativa -->
+    <section id="info" class="section info">
+      <h2>¿Por qué es importante reciclar?</h2>
+      <p>
+        Reciclar ayuda a reducir la contaminación, conservar recursos naturales como el agua y la energía, y disminuir las emisiones de gases de efecto invernadero. Además, evita que grandes cantidades de residuos terminen en vertederos, promoviendo una economía circular más sostenible.
+      </p>
+    </section>
+
+    <!-- Nueva sección: Beneficios -->
+    <section class="section benefits">
+      <h2>Beneficios del Reciclaje</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Conservación de recursos</h3>
+          <p>Reciclar reduce la necesidad de extraer materias primas, protegiendo bosques, agua y ecosistemas.</p>
+        </div>
+        <div class="card">
+          <h3>Reducción de basura</h3>
+          <p>Ayuda a disminuir los residuos que van a los vertederos o se queman, reduciendo la contaminación.</p>
+        </div>
+        <div class="card">
+          <h3>Economía circular</h3>
+          <p>Fomenta la reutilización de materiales, creando empleos verdes y oportunidades de negocio sostenibles.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consejos para la comunidad -->
+    <section class="section tips">
+      <h2>Consejos para cuidar tu comunidad</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Clasifica tus residuos</h3>
+          <p>Separa papel, plástico, vidrio y orgánico para facilitar el reciclaje.</p>
+          <img src="reco.PNG" alt="Clasificación de residuos" />
+        </div>
+        <div class="card">
+          <h3>Participa en jornadas</h3>
+          <p>Únete a actividades comunitarias de limpieza y reciclaje.</p>
+          <img src="participar.PNG" alt="Participar en limpieza comunitaria" />
+        </div>
+        <div class="card">
+          <h3>Educa a otros</h3>
+          <p>Comparte tus conocimientos con familiares y vecinos.</p>
+          <img src="educar.PNG" alt="Educar sobre reciclaje" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Nueva sección: Contacto -->
+    <section class="section contact info">
+      <h2>¿Tienes sugerencias o dudas?</h2>
+      <p>Envía un mensaje para compartir tus ideas o hacer preguntas sobre cómo mejorar tu entorno.</p>
+      <form>
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo" required />
+        <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; <span id="year"></span> Transformando Nuestro Entorno</p>
+      <p>Alisson Guadalupe Cruz Denna</p>
+      <p>CBTIS 258 Mariano Escobedo de la Peña</p>
+      <div class="socials">
+        <div class="social">
+          <img src="face.PNG" alt="Facebook" />
+          <span>Alisson Denna</span>
+        </div>
+        <div class="social">
+          <img src="insta.PNG" alt="Instagram" />
+          <span>@alissoncd13</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+

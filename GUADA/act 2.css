@@ -1,0 +1,91 @@
+body {
+    background-color: #f0f8ff;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/512px-HTML5_logo_and_wordmark.svg.png');
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 150px;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+    color: #e44d26;
+}
+
+.centrado {
+    text-align: center;
+}
+.izquierda {
+    text-align: left;
+}
+.derecha {
+    text-align: right;
+}
+.justificado {
+    text-align: justify;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+table, th, td {
+    border: 2px solid #e44d26;
+}
+th {
+    background-color: #f16529;
+    color: white;
+    padding: 10px;
+}
+td {
+    background-color: #ffeddc;
+    padding: 8px;
+}
+
+.tabla-decorada {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/100px-HTML5_logo_and_wordmark.svg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 80px;
+    color: #333;
+}
+
+.img-container {
+    text-align: center;
+    margin: 40px 0;
+    position: relative;
+    width: 320px;
+    height: 320px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img-movible {
+    width: 200px;
+    height: auto;
+    position: relative;
+    animation: mover 4s infinite alternate ease-in-out;
+    border: 3px solid #e44d26;
+    border-radius: 15px;
+}
+
+@keyframes mover {
+    0% { left: 0; top: 0; }
+    50% { left: 30px; top: 20px; }
+    100% { left: 0; top: 0; }
+}
+.imagen {
+    width: 300px;
+    margin: 20px auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+.imagen:hover {
+    transform: scale(1.1);
+}
